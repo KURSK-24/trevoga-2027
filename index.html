@@ -332,6 +332,11 @@ body.svoi #tFull{border:3px solid #c9a77c;box-shadow:0 10px 30px rgba(154,122,85
 body.svoi #tFull .tp{font-size:46px}
 .svoiban{display:none;margin:0 0 12px;padding:10px 14px;border-radius:12px;background:#13262a;color:#e6cdb0;font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;text-align:center}
 body.svoi .svoiban{display:block}
+
+#go:not(:disabled){position:relative;overflow:hidden;background:linear-gradient(110deg,#b8894f 0%,#e9c98f 30%,#fff1d2 48%,#e9c98f 62%,#b8894f 100%);background-size:250% 100%;color:#13262a;font-size:18px;font-weight:800;border:2px solid #fff3dc;box-shadow:0 0 0 0 rgba(233,201,143,.7),0 12px 30px rgba(184,137,79,.55);animation:goShine 2.6s linear infinite,goPulse 1.8s ease-out infinite}
+@keyframes goShine{0%{background-position:100% 0}100%{background-position:-150% 0}}
+@keyframes goPulse{0%{box-shadow:0 0 0 0 rgba(233,201,143,.75),0 12px 30px rgba(184,137,79,.55)}70%{box-shadow:0 0 0 14px rgba(233,201,143,0),0 12px 30px rgba(184,137,79,.55)}100%{box-shadow:0 0 0 0 rgba(233,201,143,0),0 12px 30px rgba(184,137,79,.55)}}
+@media (prefers-reduced-motion:reduce){#go:not(:disabled){animation:none}}
 </style>
 <!-- Yandex.Metrika counter -->
 <script>

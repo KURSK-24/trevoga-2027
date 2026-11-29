@@ -353,6 +353,20 @@ body.svoi .svoiban{display:block}
 .author img{flex:0 0 76px!important;width:76px!important;height:76px!important;aspect-ratio:1/1;border-radius:50%!important;border:2px solid #d9bfa0!important}
 .author b{color:#f3e6d6!important;opacity:1!important}
 .author span{color:#e9dccb!important;opacity:1!important;font-size:15px!important}
+
+.oname.pearl{display:block;text-align:center;font-size:33px!important;font-weight:700!important;letter-spacing:.01em;line-height:1.12;margin:18px 0 8px!important;background:linear-gradient(100deg,#5a3f22 0%,#8a6a45 30%,#d9a95f 46%,#f3d39a 50%,#d9a95f 54%,#8a6a45 70%,#5a3f22 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;animation:onShine 4s linear infinite}
+.oname.pearl:before,.oname.pearl:after{content:'✦';display:block;font-size:16px;letter-spacing:0;-webkit-text-fill-color:#c9a77c;color:#c9a77c;margin:4px 0}
+@keyframes onShine{0%{background-position:100% 0}100%{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.oname.pearl{animation:none}}
+.offer .ready{display:block;text-align:center}
+.acc{margin-top:6px}
+.acc summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:800;color:#8a6a45;padding:4px 12px;border:1px solid rgba(154,122,85,.45);border-radius:999px;background:#fbf1e3}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:after{content:'↓';font-size:13px}
+.acc[open] summary:after{content:'↑'}
+.acc[open] summary{margin-bottom:6px}
+.insert.ox{height:320px;object-position:50% 45%}
+.insert.ox2{object-position:62% 35%}
 </style>
 <!-- Yandex.Metrika counter -->
 <script>
@@ -491,6 +505,8 @@ ym(114710441, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
 
   <div class="scr s-b" id="nf2" style="display:none"><div class="step" id="nf2s"></div><p class="big" id="nf2l"></p><ul class="cur nfl" id="nf2u"></ul></div>
 
+  <img loading="lazy" class="insert tall ox" src="img/alleya.jpg" alt="Оксана Смирнова">
+
   <div class="scr s-c" id="expScr" style="display:none">
     <div class="step">Почему у тебя так</div>
     <div id="expWhy"></div>
@@ -502,6 +518,8 @@ ym(114710441, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
   </div>
 
   <div class="scr s-cream" id="nf4" style="display:none"><div class="step">Почему именно в 2027</div><div id="nf4t"></div></div>
+
+  <img loading="lazy" class="insert tall ox ox2" src="img/vecher.jpg" alt="Оксана Смирнова">
 
   <div class="scr s-c" id="nf5" style="display:none"><div class="step">Как это проявится</div><div id="nf5t"></div></div>
 
@@ -582,23 +600,20 @@ ym(114710441, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
 
     <div class="part lessons"><h3 class="bh">3 практических видео</h3>
       <p class="lsub">В них я объясняю:</p>
-      <div class="item"><b>Видео 1. Почему тебе тревожно именно сейчас и когда это разрешится</b>
-        <ul class="vl"><li>почему «что бы я ни делала, всё тщетно» - это не про тебя, а про период</li><li>как читать свой расчёт и даты</li><li>как не унести это состояние с собой в новый год</li></ul></div>
-      <div class="item"><b>Видео 2. Микрошаги, которые снимают тревогу</b>
-        <ul class="vl"><li>маленькие действия, которые дают опору, когда опускаются руки</li><li>с чего начать завтра утром, чтобы не выдохнуться к среде</li><li>как заметить сдвиг, даже когда кажется, что всё стоит</li></ul></div>
-      <div class="item"><b>Видео 3. Как сделать, чтобы желание исполнилось, а сложные периоды прошли иначе</b>
-        <ul class="vl"><li>какая цель на 2027 подходит именно тебе</li><li>как прожить свои сложные периоды по-другому, мягче</li><li>куда утекают силы и как их вернуть на желание</li></ul></div>
+      <div class="item"><b>Видео 1. Почему тебе тревожно именно сейчас и когда это разрешится</b><details class="acc"><summary>Что ты узнаешь</summary><ul class="vl"><li>почему «что бы я ни делала, всё тщетно» - это не про тебя, а про период</li><li>как читать свой расчёт и даты</li><li>как не унести это состояние с собой в новый год</li></ul></details></div>
+      <div class="item"><b>Видео 2. Микрошаги, которые снимают тревогу</b><details class="acc"><summary>Что ты узнаешь</summary><ul class="vl"><li>маленькие действия, которые дают опору, когда опускаются руки</li><li>с чего начать завтра утром, чтобы не выдохнуться к среде</li><li>как заметить сдвиг, даже когда кажется, что всё стоит</li></ul></details></div>
+      <div class="item"><b>Видео 3. Как сделать, чтобы желание исполнилось, а сложные периоды прошли иначе</b><details class="acc"><summary>Что ты узнаешь</summary><ul class="vl"><li>какая цель на 2027 подходит именно тебе</li><li>как прожить свои сложные периоды по-другому, мягче</li><li>куда утекают силы и как их вернуть на желание</li></ul></details></div>
     </div>
 
     <p class="olead">Эти уроки ты посмотришь вместе со своим полным расчётом на 2027. Также ты получишь три сферы, одна из которых тайная, и бонусы с подарками. Что именно войдёт, зависит от тарифа ↓</p>
 
     <div class="part prg"><h3 class="bh">Что ещё ты получишь</h3>
-      <div class="pi"><b>Твой расчёт на 2027</b><p>Твоя сфера целиком: что будет происходить и что делать в каждом случае, все периоды года с датами. Две сферы, на которых она держится, и даты, когда они совпадают с главной. На каждый трудный период по 2 действия из компенсаторики Оксаны</p></div>
-      <div class="pi"><b>Тайная третья сфера</b><p>Сфера, на которую можешь повлиять только ты сама. Она запускает весь процесс и даёт результат даже в сложные периоды 2027. Какая это сфера, её даты и шаги</p><span class="only">в полном тарифе</span></div>
-      <div class="pi"><b>Как прожить сложные периоды мягче</b><p>Полная компенсаторика Оксаны: все действия на каждый трудный период, а не по два. С ними год проходит спокойнее</p><span class="only">в полном тарифе</span></div>
-      <div class="pi"><b>Как сделать, чтобы желание исполнилось</b><p>Твоя аскеза по карте: когда её взять, на какой срок и как не сорваться</p><span class="only">в полном тарифе</span></div>
-      <div class="pi"><b>Чат с новогодней движухой</b><p>Закрытый чат с Оксаной. Вместе собираем астрологическую карту желаний, Оксана записывает голосовые про Луну: как прожить свою психику по натальной карте, как питаться, чтобы хотелось творить и хорошо выглядеть</p><span class="only">в полном тарифе</span></div>
-      <div class="pi"><b>Практики, которые успокаивают тревогу</b><p>2-3 практики Оксаны для самоуспокоения, когда накрывает</p><span class="only">в полном тарифе</span></div>
+      <div class="pi"><b>Твой расчёт на 2027</b><details class="acc"><summary>Подробнее</summary><p>Твоя сфера целиком: что будет происходить и что делать в каждом случае, все периоды года с датами. Две сферы, на которых она держится, и даты, когда они совпадают с главной. На каждый трудный период по 2 действия из компенсаторики Оксаны</p></details></div>
+      <div class="pi"><b>Тайная третья сфера</b><details class="acc"><summary>Подробнее</summary><p>Сфера, на которую можешь повлиять только ты сама. Она запускает весь процесс и даёт результат даже в сложные периоды 2027. Какая это сфера, её даты и шаги</p></details><span class="only">в полном тарифе</span></div>
+      <div class="pi"><b>Как прожить сложные периоды мягче</b><details class="acc"><summary>Подробнее</summary><p>Полная компенсаторика Оксаны: все действия на каждый трудный период, а не по два. С ними год проходит спокойнее</p></details><span class="only">в полном тарифе</span></div>
+      <div class="pi"><b>Как сделать, чтобы желание исполнилось</b><details class="acc"><summary>Подробнее</summary><p>Твоя аскеза по карте: когда её взять, на какой срок и как не сорваться</p></details><span class="only">в полном тарифе</span></div>
+      <div class="pi"><b>Чат с новогодней движухой</b><details class="acc"><summary>Подробнее</summary><p>Закрытый чат с Оксаной. Вместе собираем астрологическую карту желаний, Оксана записывает голосовые про Луну: как прожить свою психику по натальной карте, как питаться, чтобы хотелось творить и хорошо выглядеть</p></details><span class="only">в полном тарифе</span></div>
+      <div class="pi"><b>Практики, которые успокаивают тревогу</b><details class="acc"><summary>Подробнее</summary><p>2-3 практики Оксаны для самоуспокоения, когда накрывает</p></details><span class="only">в полном тарифе</span></div>
     </div>
 
 

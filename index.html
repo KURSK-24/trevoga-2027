@@ -437,6 +437,12 @@ ym(114710441, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
     io.observe(res); io.observe(end);
     var price=document.querySelector("#club .offer, #price");
     if(price) io.observe(price);
+    /* 30.11 где отваливаются: середина разбора (Периоды 2027), начало программы, тариф */
+    var marks={nf6:"polovina_razbora",tarify:"doshla_programma",tFull:"doshla_tarif"};
+    var io2=new IntersectionObserver(function(list){
+      list.forEach(function(e){ if(e.isIntersecting && shownAt) once(marks[e.target.id]); });
+    });
+    Object.keys(marks).forEach(function(id){ var el=document.getElementById(id); if(el) io2.observe(el); });
   }
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();

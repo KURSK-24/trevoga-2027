@@ -369,6 +369,7 @@ body.svoi .svoiban{display:block}
 .insert.ox2{object-position:62% 35%}
 .bs{margin-top:18px;display:grid;gap:12px}.bsc{border-radius:16px;padding:14px 14px 10px}.bsc.was{background:#efe6da;color:#5b524b}.bsc.now{background:#13262a;color:#f3e6d6}.bsk{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}.bsc.was .bsk{color:#8a7d70}.bsc.now .bsk{color:#e6cdb0}.bsc ul{margin:8px 0 0;padding-left:18px}.bsc li{margin:6px 0;font-size:15px;line-height:1.45}.bsc.now .only{display:inline-block;margin-top:4px;font-size:11px;font-weight:800;color:#13262a;background:#e6cdb0;border-radius:999px;padding:2px 8px}
 .chap{display:grid;gap:8px;margin:0 0 14px}.chap button{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:rgba(230,205,176,.1);border:1px solid rgba(230,205,176,.35);border-radius:12px;padding:10px 12px;color:#f3e6d6;font:inherit;font-size:14.5px;line-height:1.35;cursor:pointer}.chap button i{flex:none;font-style:normal;font-weight:800;color:#13262a;background:#e6cdb0;border-radius:8px;padding:2px 7px;font-size:13px}
+.lkplash{display:block;margin-top:16px;padding:14px 16px;border-radius:14px;background:linear-gradient(180deg,#f0dcc0,#d9bc95)!important;color:#13262a!important;-webkit-text-fill-color:#13262a;border:0;font-weight:700;font-size:16px;line-height:1.45;text-decoration:none;box-shadow:0 8px 22px rgba(19,38,42,.25)}
 </style>
 <!-- Yandex.Metrika counter -->
 <script>
@@ -533,7 +534,7 @@ k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNo
 
   <img loading="lazy" class="insert" id="nfImg" src="../img/sfera-dengi.jpg" alt="">
 
-  <div class="scr s-b" id="nf6" style="display:none"><div class="step">Периоды 2027</div><div class="h">Когда тревожно, а когда окно возможностей</div><p id="nf6l"></p><ul class="periods" id="nf6u"></ul><p class="lkmore" id="nf6k"></p></div>
+  <div class="scr s-b" id="nf6" style="display:none"><div class="step">Периоды 2027</div><div class="h">Когда тревожно, а когда окно возможностей</div><p id="nf6l"></p><ul class="periods" id="nf6u"></ul><a class="lkmore lkplash" id="nf6k" href="#tarify"></a></div>
 
   <div class="scr s-d" id="nf7" style="display:none"><div class="step">Но это ещё не всё</div><p id="nf7l"></p><div id="nf7c"></div><div class="lkbridge" id="nf8"></div></div>
 
@@ -1584,10 +1585,10 @@ go.onclick=function(){
    Uranus:['Хочется всё взорвать','Уран отвечает за свободу. Под нажимом любые рамки душат, и тянет резко всё поменять','Если менять всё разом, можно разрушить и то, что работало'],
    Neptune:['Всё расплывается','Нептун отвечает за чутьё. Под нажимом трудно понять, чего хочешь, и легко поверить не тому','Если плыть по течению, решения примут за тебя'],
    Pluto:['Хватка вместо доверия','Плутон отвечает за внутреннюю силу. Под нажимом хочется всё контролировать, и это выматывает быстрее любой работы','Если держать всё в кулаке, силы закончатся раньше, чем трудный период']};
-  var ECL=['Это выправляется. Как именно в твоём случае, расписано в программе','Такого можно не допустить, если знать свои даты заранее и понимать, что делать вместо рывка','Есть простые действия, которые снимают это именно в такие периоды, и они подобраны под твою карту','Это поправимо: для этого у Оксаны есть конкретные действия, и твои уже посчитаны','С этим можно справиться мягче, и в программе для этого есть свой шаг','Это меняется, когда знаешь, что делать в какую неделю. Твои недели уже посчитаны'];
+  var ECL=['Это выправляется. Как именно в твоём случае, я отдаю в программе «Код спокойствия 2027»','Такого можно не допустить, если знать свои даты заранее и понимать, что делать вместо рывка','Есть простые действия, которые снимают это именно в такие периоды, и они подобраны под твою карту','Это поправимо: для этого у Оксаны есть конкретные действия, и твои уже посчитаны','С этим можно справиться мягче, и в программе для этого есть свой шаг','Это меняется, когда знаешь, что делать в какую неделю. Твои недели уже посчитаны'];
   var items=[],seenT={};
   function add(a,c){if(!a||seenT[a[0]]||items.length>=3)return;seenT[a[0]]=1;items.push({t:a[0],b:a[1],x:a[2],c:c})}
-  hk.slice(0,2).forEach(function(k,i){add(MA[k][s.id],(i?'И это тоже выправляется: ':'Это выправляется: ')+CLP[k]+'. '+(i?'Что для этого сделать именно тебе, уже посчитано в программе':'Как это сделать в твоём случае, расписано в программе'))});
+  hk.slice(0,2).forEach(function(k,i){add(MA[k][s.id],(i?'И это тоже выправляется: ':'Это выправляется: ')+CLP[k]+'. '+(i?'Что для этого сделать именно тебе, уже посчитано в программе':'Как это сделать в твоём случае, я отдаю в программе «Код спокойствия 2027»'))});
   if(hardR){add(TB[hardR.k]);add(RC[ruler])}
   FBK[s.id].forEach(function(f){add([f.t,f.b,f.x])});
   var ec=pickN(ECL,3,'ecl'),ei=0;
@@ -1612,7 +1613,7 @@ go.onclick=function(){
    if(x.tone==='ok'){var r0=ranges(x)[0],inb=r0&&badRg.filter(function(b){return b[0]<=r0[0]&&b[1]>=r0[1]})[0];if(inb&&!inbOnce){inbOnce=1;t+='. Это окно возможностей стоит внутри тревожного периода, поэтому его важно не пропустить'}}
    return '<li><span class="lab '+x.tone+'">'+LBL[x.tone]+'</span><span class="d">'+x.d.split('; ').join(' и ')+'</span>'+cl(t)+'</li>'}).join(''):'<li>Больших периодов по этой сфере в 2027 мало, поэтому главное идёт через связанные сферы ↓</li>';
   var more6=per.filter(function(x){return top.indexOf(x)<0}).length;
-  $('nf6k').textContent='🔒 '+(more6?'По сфере «'+s.n+'» в 2027 есть ещё '+more6+' '+(function(n){var a=n%10,b=n%100;return a===1&&b!==11?'период':(a>=2&&a<=4&&(b<12||b>14)?'периода':'периодов')})(more6)+', и что делать в каждом из них по шагам, расписано в программе':'Что делать в каждом из этих периодов по шагам, расписано в программе');
+  $('nf6k').textContent='🔒 '+(more6?'По сфере «'+s.n+'» в 2027 есть ещё '+more6+' '+(function(n){var a=n%10,b=n%100;return a===1&&b!==11?'период':(a>=2&&a<=4&&(b<12||b>14)?'периода':'периодов')})(more6)+'. Что делать в каждом из них по шагам, я отдаю в программе «Код спокойствия 2027» ↓':'Что делать в каждом из этих периодов по шагам, я отдаю в программе «Код спокойствия 2027» ↓');
 
   // 7. но это ещё не всё: две связанные сферы
   var LP={1:'Когда тебя не видно, {in} нет движения. А в тревожные недели первым делом хочется спрятаться, хотя именно тогда видимость нужнее всего',
